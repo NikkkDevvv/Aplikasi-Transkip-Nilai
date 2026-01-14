@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap");
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* Style khusus Pas Foto 3x4 */
+.pas-foto {
+  width: 3cm;
+  height: 4cm;
+  object-fit: cover;
+  border: 1px solid #cbd5e1;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+  .table-container {
+    page-break-inside: auto;
+  }
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+  .print-break-before {
+    page-break-before: always;
+  }
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.grade-badge {
+  transition: all 0.2s ease-in-out;
+}
